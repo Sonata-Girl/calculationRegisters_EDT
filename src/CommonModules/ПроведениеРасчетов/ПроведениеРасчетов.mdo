@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e06f58d0-ec88-471b-bc70-6d58994d427a">
+  <name>ПроведениеРасчетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проведение расчетов</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

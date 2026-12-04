@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="da95fb37-370b-4cea-96b6-1f1ef7d74507">
+  <name>Конфигурация</name>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="2f8bc47f-9ef6-4dbb-9f18-6a6856b8a61f"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="eba9d6b8-6e10-4ffa-8143-1955268e296a"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="861e6030-de19-4a14-93da-7832cd0120ec"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="68b52720-79c9-4673-b861-f100708efaa3"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="5ce8263d-6c87-49d1-aeb3-8b4e69d9c8e3"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="8bc262ee-458c-4d25-950c-72a6ffe51012"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="15add128-02db-4e2f-a01a-a013183894e2"/>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="00ff57b8-4457-4035-a5a6-e5babcd725a7">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.РасчетЗарплаты</subsystems>
+  <commonModules>CommonModule.ПроведениеРасчетов</commonModules>
+  <catalogs>Catalog.ВидыГрафиковРабот</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <documents>Document.НачисленияСотрудникам</documents>
+  <reports>Report.ПерерасчетНачислений</reports>
+  <reports>Report.НачисленияСотрудникам</reports>
+  <dataProcessors>DataProcessor.ЗаполнениеГрафика</dataProcessors>
+  <informationRegisters>InformationRegister.ГрафикиРаботы</informationRegisters>
+  <chartsOfCalculationTypes>ChartOfCalculationTypes.ОсновныеНачисления</chartsOfCalculationTypes>
+  <calculationRegisters>CalculationRegister.Начисления</calculationRegisters>
+</mdclass:Configuration>

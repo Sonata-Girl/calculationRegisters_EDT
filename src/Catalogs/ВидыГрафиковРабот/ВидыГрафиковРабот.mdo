@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="77a603e7-7228-463e-a899-e15732c343c2">
+  <producedTypes>
+    <objectType typeId="5c8dcff4-f913-423a-8087-38372b2e09b1" valueTypeId="8bbf3af9-7912-40b7-a81d-9306640b2b76"/>
+    <refType typeId="09ce5099-7265-42a4-855b-7fda33023a31" valueTypeId="3d42661b-1316-4f9a-8029-0748a1c47750"/>
+    <selectionType typeId="63a63ec3-5d31-4541-be01-a22dfe698dd2" valueTypeId="703fa984-b976-44df-981c-9351f265532b"/>
+    <listType typeId="b9b97a15-d335-47f4-a3e6-54a47358f85e" valueTypeId="c2157106-d809-4012-8f76-fdd7fd94eafa"/>
+    <managerType typeId="e493f7a9-8c0b-4196-8586-37ca70b1d050" valueTypeId="e3f804ae-3fef-45f5-b5ea-aaa1bf183202"/>
+  </producedTypes>
+  <name>ВидыГрафиковРабот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды графиков работ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыГрафиковРабот.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВидыГрафиковРабот.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="45411673-cd21-421f-a136-902b9abd1286">
+      <name>Пятидневка</name>
+      <description>Пятидневка</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="f90f225d-6d90-4706-b35c-dfa851853270">
+      <name>Шестидневка</name>
+      <description>Шестидневка</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

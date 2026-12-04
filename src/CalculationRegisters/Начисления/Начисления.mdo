@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a7da9547-4897-40c6-9d67-8d7fdde2f2ce">
+  <producedTypes>
+    <selectionType typeId="66ea49ec-7f44-4320-84f1-5833a962817b" valueTypeId="52ed1a55-a644-4c85-b209-de4b1d114327"/>
+    <listType typeId="fba58393-1138-434a-ab44-0318dbe44553" valueTypeId="70e70403-c7d1-4554-b8cd-16c3a175e206"/>
+    <managerType typeId="d8b738fc-5cdf-4f49-8fad-79036582f24a" valueTypeId="5bf21caa-a17d-4892-85a4-684286b22702"/>
+    <recordSetType typeId="a98091b7-c9a0-4aa4-91b9-05412f39a13c" valueTypeId="ad9c9d04-5b25-469a-acee-f4a9bca90d54"/>
+    <recordKeyType typeId="358dad08-d3d8-4cdf-ab3d-5b33f3ffdcae" valueTypeId="6e948546-2aea-4422-824a-e7fe98c75179"/>
+    <recordType typeId="6162155d-2c85-44e7-a7c7-947b80f9b012" valueTypeId="6c0032dc-9d7c-412a-8295-a3f3a49e6fbd"/>
+    <recalcsType typeId="56bf058f-3c58-407d-8688-85ab9c4890d2" valueTypeId="8c11281f-49c1-416e-a4cc-88e90cae41cc"/>
+  </producedTypes>
+  <name>Начисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <actionPeriod>true</actionPeriod>
+  <basePeriod>true</basePeriod>
+  <schedule>InformationRegister.ГрафикиРаботы</schedule>
+  <scheduleValue>InformationRegister.ГрафикиРаботы.Resource.Значение</scheduleValue>
+  <scheduleDate>InformationRegister.ГрафикиРаботы.Dimension.Дата</scheduleDate>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.ОсновныеНачисления</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Движения в регистре Начисления</value>
+  </extendedListPresentation>
+  <resources uuid="436a1bf0-7a6d-4990-8d67-f0cbb5c0f9f9">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <attributes uuid="f4e81282-152e-4c83-ac70-7368dfe4d032">
+    <name>ГрафикРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>График работы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыГрафиковРабот</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="2ac89997-d7e7-4a96-b8e4-fff146f595cc">
+    <name>ИсходныеДанные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходные данные</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <dimensions uuid="d7d42ee8-4836-407e-a573-4bac554eda46">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <baseDimension>true</baseDimension>
+  </dimensions>
+  <recalculations uuid="d9e9ee53-1402-43a0-834b-a0a75113b038">
+    <producedTypes>
+      <recordType typeId="960f8e6e-9a15-4bd0-bced-eb767643246d" valueTypeId="c8433964-e4e0-473c-97f5-c496fabf602b"/>
+      <managerType typeId="acbbc96e-2c82-4b28-a94a-4c1ada27ef2f" valueTypeId="a1551906-8e5f-4e36-ab43-64171a21f13f"/>
+      <recordSetType typeId="f736a943-b480-428c-9491-f51157efa12a" valueTypeId="1f550a04-893a-4f25-9f92-f389229dc31e"/>
+    </producedTypes>
+    <name>Перерасчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перерасчет</value>
+    </synonym>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <dimensions uuid="8c946b69-8bfa-470b-bade-a0085e7b3175">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <registerDimension>CalculationRegister.Начисления.Dimension.Сотрудник</registerDimension>
+      <leadingRegisterData>CalculationRegister.Начисления.Dimension.Сотрудник</leadingRegisterData>
+    </dimensions>
+  </recalculations>
+</mdclass:CalculationRegister>

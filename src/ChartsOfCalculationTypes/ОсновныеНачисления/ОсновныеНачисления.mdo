@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCalculationTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="38e4e5ac-3f2b-4346-9766-18b4b484f8db">
+  <producedTypes>
+    <objectType typeId="611c6bf2-96dd-482d-b8cf-4aaf2b6846bd" valueTypeId="2ac4af1f-000f-4434-8a81-2a0fdc669549"/>
+    <refType typeId="dafadefb-75a4-4e68-96d6-6e79463db54d" valueTypeId="460465ae-5cc8-4e61-8858-c94c6d28949f"/>
+    <selectionType typeId="57684657-51e0-4f0f-9bfd-4c354bc8c375" valueTypeId="a1cacbf1-3e3c-4331-869a-5730b2127779"/>
+    <listType typeId="9f079e3c-bdf4-4c67-a068-609e891b5d04" valueTypeId="beb358c5-28ad-4e7c-9532-343ee267ec58"/>
+    <managerType typeId="de72345e-aff7-4137-a5ba-c4d1dc36414a" valueTypeId="0da6eb0d-77f1-4fdc-9866-afb5d003a62b"/>
+    <displacingCalculationTypesType typeId="985716e4-54e5-4907-bbc8-1288968a79ae" valueTypeId="42567211-c820-4c78-992e-f75af1f48cc9"/>
+    <displacingCalculationTypesRowType typeId="731861ca-e55d-44ab-b2c2-e5b2b69189e0" valueTypeId="eebafc27-9e2d-4ea1-8a0a-5dbde95ba399"/>
+    <baseCalculationTypesType typeId="66ed2b27-bea6-44c1-9784-db1d2387d062" valueTypeId="45642aa3-14e0-4771-93ea-b3088a50a822"/>
+    <baseCalculationTypesRowType typeId="62dec206-8ea0-42aa-8d1a-74d20b58bcf4" valueTypeId="757c82fb-e64e-456e-a439-9c4ed4c18a69"/>
+    <leadingCalculationTypesType typeId="13bd8e52-38f5-4df4-876f-6d381d9ace20" valueTypeId="ea4bcc55-29be-4ff4-b304-b7dfb7209192"/>
+    <leadingCalculationTypesRowType typeId="d6c47ec8-4d72-434a-b700-0f67f3cc30b3" valueTypeId="f828f801-d693-49ef-998d-98f660f26375"/>
+  </producedTypes>
+  <name>ОсновныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCalculationTypes.ОсновныеНачисления.StandardAttribute.Description</inputByString>
+  <inputByString>ChartOfCalculationTypes.ОсновныеНачисления.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <listPresentation>
+    <key>ru</key>
+    <value>Виды расчетов</value>
+  </listPresentation>
+  <codeLength>9</codeLength>
+  <descriptionLength>40</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <dependenceOnCalculationTypes>OnActionPeriod</dependenceOnCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.ОсновныеНачисления</baseCalculationTypes>
+  <actionPeriodUse>true</actionPeriodUse>
+  <predefined>
+    <items id="794f9359-c99c-4b8d-b006-5e5e1ed5fb9e">
+      <name>Невыход</name>
+      <description>Невыход</description>
+      <code xsi:type="core:StringValue">
+        <value>Невыход</value>
+      </code>
+    </items>
+    <items id="17d5d5d3-6001-46f9-88ac-cce4defaf48c">
+      <name>Оклад</name>
+      <description>Оклад</description>
+      <code xsi:type="core:StringValue">
+        <value>Оклад</value>
+      </code>
+      <displaced>ChartOfCalculationTypes.ОсновныеНачисления.Невыход</displaced>
+      <leading>ChartOfCalculationTypes.ОсновныеНачисления.Невыход</leading>
+    </items>
+    <items id="067a5d64-c5d9-4c4d-b7e7-16267b38e2a8">
+      <name>Премия</name>
+      <description>Премия</description>
+      <code xsi:type="core:StringValue">
+        <value>Премия</value>
+      </code>
+      <displaced>ChartOfCalculationTypes.ОсновныеНачисления.Невыход</displaced>
+      <base>ChartOfCalculationTypes.ОсновныеНачисления.Оклад</base>
+      <leading>ChartOfCalculationTypes.ОсновныеНачисления.Невыход</leading>
+      <leading>ChartOfCalculationTypes.ОсновныеНачисления.Оклад</leading>
+    </items>
+  </predefined>
+</mdclass:ChartOfCalculationTypes>

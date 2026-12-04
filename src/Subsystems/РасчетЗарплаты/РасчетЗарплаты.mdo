@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb748245-2e7f-44b3-ac47-f77347f51bc4">
+  <name>РасчетЗарплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расчет зарплаты</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>ChartOfCalculationTypes.ОсновныеНачисления</content>
+  <content>Catalog.ВидыГрафиковРабот</content>
+  <content>InformationRegister.ГрафикиРаботы</content>
+  <content>DataProcessor.ЗаполнениеГрафика</content>
+  <content>CalculationRegister.Начисления</content>
+  <content>Catalog.Сотрудники</content>
+  <content>Document.НачисленияСотрудникам</content>
+  <content>Report.ПерерасчетНачислений</content>
+  <content>Report.НачисленияСотрудникам</content>
+</mdclass:Subsystem>
